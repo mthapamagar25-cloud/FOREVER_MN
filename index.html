@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Happy New Year, Merii Nizu</title>
+<title>Happy New Year, Merii pyarii budu 💋</title>
 <meta name="claude:search" content="An interactive New Year 2027 love page for a wife. A sparkler writes 2027 around a couple's photo and counts down to midnight. She can draw with the sparkler, light four rockets named after her pet names, count down on a bench and see fireworks spell a message, slide the sun up, tap days on a twelve-month calendar of promises, and read and sign a letter. Night teal, coral and sun yellow. Also a digital New Year card.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#03161b">
@@ -132,7 +132,7 @@ nav button .wave{display:none}nav button[aria-pressed=true] .wave{display:inline
 </dialog>
 
 <style>
-#names{--c:#3fd015;--mw:min(100vw,440px,(100vh - 362px)/1.178);--mw:min(100vw,440px,(100svh - 362px)/1.178);--wall:96px;height:max(610px,calc(100vh - var(--nav)));height:max(610px,min(calc(100svh - var(--nav)),900px));background:linear-gradient(var(--deep),#052f38 34%,#0c5661 82%);text-align:center}
+#names{--c:#3fd015;--mw:min(100vw,56vh,520px);--mw:min(100vw,56svh,520px);--up:64px;--wall:96px;height:max(610px,calc(100vh - var(--nav)));height:max(610px,min(calc(100svh - var(--nav)),900px));background:linear-gradient(var(--deep),#052f38 34%,#0c5661 82%);text-align:center}
 #names header{position:relative;z-index:6;display:grid;justify-items:center;gap:10px;padding:clamp(16px,3svh,34px) 18px 0}
 #names h2{max-width:11em}
 #say{min-height:2.7em;max-width:22em;font-size:20px;line-height:1.35;text-wrap:balance}
@@ -140,8 +140,9 @@ nav button .wave{display:none}nav button[aria-pressed=true] .wave{display:inline
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 #names .stars{inset:0 0 40%}
 .skyglow{position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse 85% 52% at var(--gx,50%) var(--gy,34%),var(--c),transparent);opacity:0}
-.me{position:absolute;z-index:1;left:50%;bottom:calc(var(--wall) - 34px);width:var(--mw);margin-left:calc(var(--mw)/-2);aspect-ratio:900/1060}
-.me{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 89%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 89%,transparent)}
+.me{position:absolute;z-index:1;left:50%;bottom:calc(var(--wall) + var(--up));width:var(--mw);margin-left:calc(var(--mw)/-2);aspect-ratio:1128/672}
+.slab{position:absolute;z-index:0;left:0;right:0;bottom:var(--wall);height:calc(var(--up) + 14px);background:linear-gradient(#1c3438 0 14px,#071a1f 14px 24px,#234a50 24px 27px,#14303600 27px),#122b31}
+.me{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .me img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.1s}
 .me img:first-child{opacity:1}
 .me img.on{opacity:1;transition-duration:.09s}
@@ -162,10 +163,10 @@ nav button .wave{display:none}nav button[aria-pressed=true] .wave{display:inline
 .rk.done .tag{background:var(--k)}
 #names canvas{z-index:4}
 @media(min-width:900px){
-  #names{--mw:min(46vw,(100vh - 164px)/1.178,620px);--mw:min(46vw,(100svh - 164px)/1.178,620px);--wall:118px;height:max(660px,min(100vh,880px))}
+  #names{--mw:min(48vw,100vh,760px);--mw:min(48vw,100svh,760px);--up:30px;--wall:118px;height:max(660px,min(100vh,880px))}
   #names header{width:50%;margin-left:max(5vw,calc(50vw - 620px));justify-items:start;text-align:left;padding:clamp(48px,8vh,84px) 0 0}
   #say{font-size:23px;min-height:2.7em}
-  .me{left:auto;right:max(3vw,calc(50vw - 640px));margin:0;bottom:calc(var(--wall) - 60px)}
+  .me{left:auto;right:max(3vw,calc(50vw - 640px));margin:0;bottom:calc(var(--wall) + var(--up))}
   .rack{left:max(3vw,calc(50vw - 640px));right:auto;width:min(48vw,600px);grid-template-columns:repeat(4,minmax(0,1fr));bottom:26px}
   .rk svg{width:100px;height:222px}
   .tag{font-size:24px;min-width:92px;padding:8px 12px 4px}.tag small{font-size:16px}
@@ -176,11 +177,12 @@ nav button .wave{display:none}nav button[aria-pressed=true] .wave{display:inline
   <div class="skyglow" aria-hidden="true"></div>
   <header>
     <h2>Four rockets, one for each name.</h2>
-    <p id="say" aria-live="polite">Light one. Whatever colour it bursts, that’s the colour I turn.</p>
+    <p id="say" aria-live="polite">Light one. Whatever colour it bursts, that’s the colour we turn.</p>
   </header>
-  <div class="me" id="me" role="img" aria-label="Me in my flat cap and glasses, looking at you, lit up by the fireworks">
-    <img src="photos/milan-dark.webp" width="900" height="1060" alt="" decoding="async"><img data-c="green" class="on" src="photos/milan-green.webp" width="900" height="1060" alt=""><img data-c="pink" src="photos/milan-pink.webp" width="900" height="1060" alt=""><img data-c="gold" src="photos/milan-gold.webp" width="900" height="1060" alt=""><img data-c="blue" src="photos/milan-blue.webp" width="900" height="1060" alt="">
+  <div class="me" id="me" role="img" aria-label="The two of us from behind on our bench, your head on my shoulder, lit up by the fireworks">
+    <img src="photos/us-bench-night.webp" width="1128" height="672" alt="" decoding="async"><img data-c="green" class=on src="photos/us-bench-green.webp" width="1128" height="672" alt=""><img data-c="pink" src="photos/us-bench-pink.webp" width="1128" height="672" alt=""><img data-c="gold" src="photos/us-bench-gold.webp" width="1128" height="672" alt=""><img data-c="blue" src="photos/us-bench-blue.webp" width="1128" height="672" alt="">
   </div>
+  <div class="slab" aria-hidden="true"></div>
   <div class="wall" aria-hidden="true"></div>
   <div class="rack" id="rack"></div>
   <canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas>
@@ -442,7 +444,7 @@ footer p{font-size:19px;text-wrap:balance}
 <section id="photos">
   <h2>Us, without the fireworks.</h2>
   <p>The real photos, just as they are. Tap one to see it big.</p>
-  <div class="hang"><div class="line" id="line" tabindex="0" role="region" aria-label="Our five photos"></div></div>
+  <div class="hang"><div class="line" id="line" tabindex="0" role="region" aria-label="Our four photos"></div></div>
   <footer>
     <p>Made for Merii Nizu, with all my love. Milan, New Year 2027.</p>
     <a class="quiet" href="#tonight">Back to tonight</a>
@@ -816,7 +818,7 @@ const clock=$('#clock');
   function tell(t){say.classList.remove('new');void say.offsetWidth;say.textContent=t;say.classList.add('new')}
   function land(o){ const z=zone(stg); sky.burst(z.x,z.y,Math.min(z.w*.36,170),o.c,o.b); snd.boom(.85); buzz(30); tell(o.t); pen.drop(); stg.g[0].clearRect(0,0,stg.w,stg.h); current=null;
     const W=word(o.k,z.x,z.y,z.w,z.h); wr.style.opacity=1; pen.write(stg,stg.g[0],W.S,opt(W,o.c)).then(()=>{current=o}); done.add(o.k);
-    clearTimeout(after); if(done.size===4&&first)after=setTimeout(()=>{first=false;tell('Four names, four colours, and I look at you the same way every time.');for(let i=0;i<4;i++)sky.at(i*.42,()=>{sky.burst(z.x+(i-1.5)*z.w*.24,z.y+rnd(20,-30),Math.min(z.w*.24,120),KIN[i].c,'round');snd.boom(.5)});stg.wake()},5200) }
+    clearTimeout(after); if(done.size===4&&first)after=setTimeout(()=>{first=false;tell('Four names, four colours, and your head on my shoulder in every one.');for(let i=0;i<4;i++)sky.at(i*.42,()=>{sky.burst(z.x+(i-1.5)*z.w*.24,z.y+rnd(20,-30),Math.min(z.w*.24,120),KIN[i].c,'round');snd.boom(.5)});stg.wake()},5200) }
   rack.onclick=e=>{ const b=e.target.closest('.rk'); if(!b||b.classList.contains('gone'))return; snd.invite(); const o=KIN[b.dataset.i], r=$('svg',b).getBoundingClientRect(), q=sec.getBoundingClientRect(), z=zone(stg);
     b.classList.add('done'); if(calm){put(o,stg);current=o;tint(o.c,1,z.x,z.y);tell(o.t);return}
     b.classList.add('gone'); setTimeout(()=>b.classList.remove('gone'),3800); clearTimeout(after); snd.whoosh(.8); buzz(15);
@@ -916,7 +918,7 @@ const clock=$('#clock');
 }
 
 /* ================= 7. the photos ================= */
-{ const PH=[['us.jpg',720,960,'The two of us in the park, your head leaning on mine','The day you leaned in.'],['bench.jpg',564,692,'The two of us from behind on a bench, your head on my shoulder','Our bench.'],['hug.jpg',604,668,'The two of us hugging by the railing, your arm around my neck','The long one.'],['her.jpg',1500,1113,'You, close up, smiling','My favourite close-up.'],['milan.jpg',1080,1440,'Me in a flat cap and glasses, lit bright green at a fair','Me. Very green, very yours.']];
+{ const PH=[['us.jpg',720,960,'The two of us in the park, your head leaning on mine','The day you leaned in.'],['bench.jpg',564,692,'The two of us from behind on a bench, your head on my shoulder','Our bench.'],['hug.jpg',604,668,'The two of us hugging by the railing, your arm around my neck','The long one.'],['her.jpg',1500,1113,'You, close up, smiling','My favourite close-up.']];
   const line=$('#line'), box=$('#view'); let i=0;
   line.innerHTML=PH.map((p,k)=>`<button type="button" data-pic="${k}" style="--r:${[-2,1.6,-1.2,1.4,-1.8][k]}deg" aria-label="See it big: ${p[4]}"><img src="photos/${p[0]}" width="${p[1]}" height="${p[2]}" alt="${p[3]}" loading="lazy"></button>`).join('');
   const show=k=>{i=(k+PH.length)%PH.length;$('#big').src='photos/'+PH[i][0];$('#big').alt=PH[i][3];$('#cap').textContent=PH[i][4]};
